@@ -1,0 +1,13 @@
+{
+  "name": "p2p-remote-desktop",
+  "version": "1.0.0",
+  "description": "P2P 远程桌面工具 - 通过 WebRTC 实现屏幕共享和远程控制",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
